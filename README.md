@@ -36,7 +36,11 @@
 ---
 
 ## 필수 기능
+<sub>플레이어 입력 시 왼쪽 상단에 알림 및 게임 판정</sub>
+
 <img width="3421" height="1262" alt="Screenshot 2025-09-04 165530" src="https://github.com/user-attachments/assets/d91cbf9b-1239-48fc-952a-ad0cd1b89a09" />
+<sub>두 플레이어가 모두 최대 기회를 다 소진했을 때 Draw 알림 (한 명이라도 승리하면 승리 알림)</sub>
+
 <img width="626" height="473" alt="Screenshot 2025-09-04 165602" src="https://github.com/user-attachments/assets/943583a0-a267-46c8-a0e9-8448d8e85266" />
 
 ### GameMode 서버 로직
@@ -66,6 +70,8 @@
 ---
 
 ## 도전 기능
+<sub>왼쪽 중앙에 어떤 플레이어의 차례인지 현재 턴이 몇 초 남았는지 업데이트 및 본인 턴이 아니었는데 입력 시 해당 플레이어에게 알림 </sub>
+
 <img width="3228" height="1251" alt="Screenshot 2025-09-04 165537" src="https://github.com/user-attachments/assets/e7e2fe7e-601c-4a9b-b6b1-743fc89c77dd" />
 
 ### 턴 제어 기능
