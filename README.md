@@ -36,6 +36,8 @@
 ---
 
 ## 필수 기능
+<img width="3421" height="1262" alt="Screenshot 2025-09-04 165530" src="https://github.com/user-attachments/assets/d91cbf9b-1239-48fc-952a-ad0cd1b89a09" />
+<img width="626" height="473" alt="Screenshot 2025-09-04 165602" src="https://github.com/user-attachments/assets/943583a0-a267-46c8-a0e9-8448d8e85266" />
 
 ### GameMode 서버 로직
 - `ANTGameModeBase`에서 **게임의 전체 진행**을 관리
@@ -64,6 +66,7 @@
 ---
 
 ## 도전 기능
+<img width="3228" height="1251" alt="Screenshot 2025-09-04 165537" src="https://github.com/user-attachments/assets/e7e2fe7e-601c-4a9b-b6b1-743fc89c77dd" />
 
 ### 턴 제어 기능
 - `StartTurnTimer()`, `OnTurnTimerExpired()`로 턴 관리
